@@ -1,8 +1,8 @@
 {
   "name": "Poon Lim Remotion",
-  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-20-bullseye",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-20-bookworm",
   "forwardPorts": [3000],
-  "postCreateCommand": "npm install",
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y ffmpeg && npm install",
   "customizations": {
     "vscode": {
       "extensions": ["remotion.remotion-vscode"]
